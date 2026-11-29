@@ -4,6 +4,8 @@ A full-stack app where each player logs in, forges a personal rank card, names i
 whatever they like, and watches it level up through six tiers as they log ranked
 wins and achievements:
 
+Live website : https://nexus-cards-one.vercel.app
+
 **Bronze → Silver → Neon → Gold → Diamond → Titanium**
 
 - **Backend:** Python + FastAPI, SQLite (via SQLAlchemy), JWT auth, bcrypt password hashing
