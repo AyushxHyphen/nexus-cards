@@ -1,3 +1,4 @@
+import os
 from datetime import datetime, timedelta, timezone
 from typing import Optional
 
@@ -12,7 +13,7 @@ import models
 
 # NOTE: In production, load SECRET_KEY from an environment variable / secrets
 # manager. A hardcoded key here is fine only for local development.
-SECRET_KEY = "CHANGE_ME_super_secret_dev_key_please_rotate_in_production"
+SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-fallback-change-me")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 7 days
 
